@@ -1,4 +1,5 @@
 export interface Skill {
+  _id?: string;
   name: string;
   level: number; // 0-100
   years: number;
@@ -8,6 +9,7 @@ export interface Skill {
 }
 
 export interface Project {
+  _id?: string;
   id: string | number;
   title: string;
   subtitle: string;
@@ -82,532 +84,1233 @@ export const SKILLS: Skill[] = [
   { name: 'Wireframing & Prototyping', level: 85, years: 4, category: 'design', projectsUsing: ['HydroStore Portal'], certifications: [] },
 ];
 
-const SH = 'Shopify'; // shorthand
-const LIQ = ['Shopify', 'Liquid', 'JavaScript', 'HTML', 'CSS'];
-const SH_METRICS = (type: string, year: string) => [
-  { label: 'Platform', value: SH },
-  { label: 'Type', value: type },
-  { label: 'Year', value: year },
-];
-const SH_CS = (storeName: string, niche: string) => ({
-  problem: `${storeName} needed a high-converting Shopify store tailored for the ${niche} market that would build trust and drive sales.`,
-  solution: `Built a fully custom Shopify theme with brand-aligned visuals, optimized product pages, trust sections, and a seamless checkout experience.`,
-  process: [
-    'Designed brand-consistent layouts with niche-specific visual language.',
-    'Built custom Liquid sections for hero, product pages, and trust elements.',
-    'Optimized mobile UX and page speed for maximum conversion.',
-  ],
-  result: `Delivered a polished, professional ${niche} storefront that elevates the brand and improves conversion rates.`,
-});
+
 
 export const PROJECTS: Project[] = [
-  // ─── SHOPIFY — 2026 ────────────────────────────────────────────────────────
   {
-    id: 53, title: 'iBlue Labs', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Premium wellness & supplement brand with bold visuals and high-converting product layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/ibluelabs.png', tags: LIQ,
-    metrics: SH_METRICS('Wellness', '2026'),
-    demoUrl: 'https://www.ibluelabs.co.uk/', githubUrl: '',
-    caseStudy: SH_CS('iBlue Labs', 'wellness supplement'),
-  },
-  {
-    id: 52, title: 'Ferri Fashion Store', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Luxury fashion brand with elegant design and refined high-end shopping experience',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/ferri.png', tags: LIQ,
-    metrics: SH_METRICS('Fashion', '2026'),
-    demoUrl: 'https://ferri-9103.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Ferri Fashion', 'luxury fashion'),
-  },
-  {
-    id: 51, title: '5 Star Magnets', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Custom sports magnet brand with personalized products and conversion-focused layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/5star-magnets.png', tags: LIQ,
-    metrics: SH_METRICS('Sports', '2026'),
-    demoUrl: 'https://5-star-magnets-2.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('5 Star Magnets', 'custom sports merchandise'),
-  },
-  {
-    id: 50, title: 'RoaVO Shop', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Voice-over apparel brand with lifestyle-driven design and niche-focused branding',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/roavoshop.png', tags: LIQ,
-    metrics: SH_METRICS('Apparel', '2026'),
-    demoUrl: 'https://www.roavoshop.com/', githubUrl: '',
-    caseStudy: SH_CS('RoaVO Shop', 'niche voice-over apparel'),
-  },
-  {
-    id: 49, title: 'LorenzAc Beauty Box', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Beauty subscription box store with elegant flows and visually appealing product pages',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/lorenze.png', tags: LIQ,
-    metrics: SH_METRICS('Beauty', '2026'),
-    demoUrl: 'https://lorenzac-beauty-box.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('LorenzAc Beauty Box', 'beauty subscription'),
-  },
-  {
-    id: 48, title: 'Amone', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Modern lifestyle brand store with clean aesthetics and premium product presentation',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/amone.png', tags: LIQ,
-    metrics: SH_METRICS('Lifestyle', '2026'),
-    demoUrl: 'https://amonebln.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Amone', 'lifestyle brand'),
-  },
-  {
-    id: 47, title: 'Anush Scales', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Precision weighing & scale equipment brand with professional B2B Shopify storefront',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/anush-scales.png', tags: LIQ,
-    metrics: SH_METRICS('Equipment', '2026'),
-    demoUrl: 'https://anush-scales.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Anush Scales', 'precision equipment'),
-  },
-  {
-    id: 46, title: 'ARMRA', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Health & immunity brand powered by colostrum with science-backed storytelling',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/armra.png', tags: LIQ,
-    metrics: SH_METRICS('Health', '2026'),
-    demoUrl: 'https://tryarmra.com/', githubUrl: '',
-    caseStudy: SH_CS('ARMRA', 'health & immunity'),
-  },
-  {
-    id: 45, title: 'Ascend', date: '2026', team: 'Solo', featured: false,
-    subtitle: 'Premium brand store with modern design, strong CTAs, and conversion-optimized layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/ascend.jpg', tags: LIQ,
-    metrics: SH_METRICS('Premium', '2026'),
-    demoUrl: 'https://ascend-brands.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Ascend', 'premium brand'),
-  },
-  // ─── SHOPIFY — 2025 ────────────────────────────────────────────────────────
-  {
-    id: 44, title: 'Big D Energy', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Bold lifestyle & apparel brand with high-energy branding and direct-to-consumer layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/big-d-energy.png', tags: LIQ,
-    metrics: SH_METRICS('Apparel', '2025'),
-    demoUrl: 'https://big-d-energy.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Big D Energy', 'bold lifestyle apparel'),
-  },
-  {
-    id: 43, title: 'Blank Club', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Minimalist blank apparel brand with clean visuals and a blank-canvas aesthetic',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/blank-club.png', tags: LIQ,
-    metrics: SH_METRICS('Apparel', '2025'),
-    demoUrl: 'https://blank-club.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Blank Club', 'minimalist apparel'),
-  },
-  {
-    id: 42, title: 'Bloomshine', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Beauty & skincare brand with vibrant product photography and trust-first design',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/bloomshine.png', tags: LIQ,
-    metrics: SH_METRICS('Beauty', '2025'),
-    demoUrl: 'https://bloomshine.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Bloomshine', 'beauty & skincare'),
-  },
-  {
-    id: 41, title: 'BUR', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Contemporary fashion brand with editorial-style product pages and bold typography',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/bur.png', tags: LIQ,
-    metrics: SH_METRICS('Fashion', '2025'),
-    demoUrl: 'https://bur-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('BUR', 'contemporary fashion'),
-  },
-  {
-    id: 40, title: 'Burlap & Barrel', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Single-origin spices & specialty food brand with storytelling-led product pages',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/burlap.png', tags: LIQ,
-    metrics: SH_METRICS('Food', '2025'),
-    demoUrl: 'https://burlapandbarrel.com/', githubUrl: '',
-    caseStudy: SH_CS('Burlap & Barrel', 'specialty spices & food'),
-  },
-  {
-    id: 39, title: 'Caring Gate', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Healthcare & caregiving products brand with compassionate branding and accessible UX',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/caring-gate.png', tags: LIQ,
-    metrics: SH_METRICS('Healthcare', '2025'),
-    demoUrl: 'https://caring-gate.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Caring Gate', 'caregiving & healthcare products'),
-  },
-  {
-    id: 38, title: 'Coffee Brand', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Artisan coffee brand with rich imagery, origin storytelling, and subscription upsell',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/coffee.png', tags: LIQ,
-    metrics: SH_METRICS('Food & Beverage', '2025'),
-    demoUrl: 'https://coffee-brand-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Coffee Brand', 'artisan coffee'),
-  },
-  {
-    id: 37, title: 'Cross Store', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Multi-category Shopify store with clean navigation and conversion-optimized layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/cross.png', tags: LIQ,
-    metrics: SH_METRICS('Multi-category', '2025'),
-    demoUrl: 'https://cross-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Cross Store', 'multi-category retail'),
-  },
-  {
-    id: 36, title: 'Dizzy Doodle', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Playful kids art & craft brand with fun visual identity and a family-friendly layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/dizzy-doodle.png', tags: LIQ,
-    metrics: SH_METRICS('Kids & Art', '2025'),
-    demoUrl: 'https://dizzy-doodle.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Dizzy Doodle', 'kids art & craft'),
-  },
-  {
-    id: 35, title: 'Essence of Peace', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Wellness & aromatherapy brand with calming design and mindful product presentation',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/essence-of-peace.png', tags: LIQ,
-    metrics: SH_METRICS('Wellness', '2025'),
-    demoUrl: 'https://essence-of-peace.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Essence of Peace', 'wellness & aromatherapy'),
-  },
-  {
-    id: 34, title: 'Expedition Rally', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Outdoor adventure & gear brand with rugged visuals and an action-oriented layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/expedition-rally.png', tags: LIQ,
-    metrics: SH_METRICS('Outdoor', '2025'),
-    demoUrl: 'https://expedition-rally.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Expedition Rally', 'outdoor adventure gear'),
-  },
-  {
-    id: 33, title: 'Eye Care Store', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Optical & eye care brand with clinical-clean design and product-focused UX',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/eye.jpeg', tags: LIQ,
-    metrics: SH_METRICS('Health', '2025'),
-    demoUrl: 'https://eye-care-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Eye Care Store', 'optical & eye care'),
-  },
-  {
-    id: 32, title: 'FODN Furniture', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Modern furniture brand with immersive room visualization and premium product pages',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/fodn-furniture.png', tags: LIQ,
-    metrics: SH_METRICS('Furniture', '2025'),
-    demoUrl: 'https://fodn-furniture.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('FODN Furniture', 'modern furniture & home decor'),
-  },
-  {
-    id: 31, title: 'Furroow', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Pet care & accessories brand with friendly branding and a pet-owner-first layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/furroow.png', tags: LIQ,
-    metrics: SH_METRICS('Pet Care', '2025'),
-    demoUrl: 'https://furroow.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Furroow', 'pet care & accessories'),
-  },
-  {
-    id: 30, title: 'Giselle', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Elegant women\'s fashion boutique with editorial-style product displays and refined UX',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/giselle.png', tags: LIQ,
-    metrics: SH_METRICS('Fashion', '2025'),
-    demoUrl: 'https://giselle-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Giselle', 'women\'s fashion boutique'),
-  },
-  {
-    id: 29, title: 'Health Fire & Ice', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Contrast therapy & recovery brand with energetic design and performance-focused layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/health-fire-ice.png', tags: LIQ,
-    metrics: SH_METRICS('Health', '2025'),
-    demoUrl: 'https://health-fire-ice.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Health Fire & Ice', 'contrast therapy & recovery'),
-  },
-  {
-    id: 28, title: 'KitFix', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Sports kit repair & customization service with a bold athletic brand identity',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/kitfix.png', tags: LIQ,
-    metrics: SH_METRICS('Sports', '2025'),
-    demoUrl: 'https://kitfix.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('KitFix', 'sports kit repair & customization'),
-  },
-  {
-    id: 27, title: 'Little Blue Pigeon', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Children\'s clothing brand with soft, whimsical design and family-friendly shopping UX',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/little-blue-pigeon.png', tags: LIQ,
-    metrics: SH_METRICS('Kids Fashion', '2025'),
-    demoUrl: 'https://little-blue-pigeon.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Little Blue Pigeon', 'children\'s clothing'),
-  },
-  {
-    id: 26, title: 'Lyqora', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Premium spirits & liquor brand with sophisticated design and age-verified storefront',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/lyqora.png', tags: LIQ,
-    metrics: SH_METRICS('Spirits', '2025'),
-    demoUrl: 'https://lyqora.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Lyqora', 'premium spirits & liquor'),
-  },
-  {
-    id: 25, title: 'Make Store', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'DIY & maker brand with community-driven design and tool-focused product layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/Make.jfif', tags: LIQ,
-    metrics: SH_METRICS('DIY / Maker', '2025'),
-    demoUrl: 'https://make-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Make Store', 'DIY & maker tools'),
-  },
-  {
-    id: 24, title: 'Masonic Store', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Masonic regalia & gifts store with distinguished branding and detailed product pages',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/masonic.png', tags: LIQ,
-    metrics: SH_METRICS('Gifts', '2025'),
-    demoUrl: 'https://masonic-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Masonic Store', 'masonic regalia & specialty gifts'),
-  },
-  {
-    id: 23, title: 'Muffits', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Snack & food brand with playful packaging-style design and impulse-buy optimized layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/muffits.jfif', tags: LIQ,
-    metrics: SH_METRICS('Food', '2025'),
-    demoUrl: 'https://muffits.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Muffits', 'snack & food brand'),
-  },
-  {
-    id: 22, title: 'OGH Auto Parts', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Automotive parts & accessories store with functional catalog and performance-focused design',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/ogh-auto-parts.png', tags: LIQ,
-    metrics: SH_METRICS('Automotive', '2025'),
-    demoUrl: 'https://ogh-auto-parts.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('OGH Auto Parts', 'automotive parts & accessories'),
-  },
-  {
-    id: 21, title: 'Panama Store', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Tropical lifestyle brand with warm, vibrant aesthetics and a travel-inspired layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/panama.jfif', tags: LIQ,
-    metrics: SH_METRICS('Lifestyle', '2025'),
-    demoUrl: 'https://panama-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Panama Store', 'tropical lifestyle'),
-  },
-  {
-    id: 20, title: 'Phase', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Fashion-forward brand with phase-driven seasonal collections and editorial product pages',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/phase.png', tags: LIQ,
-    metrics: SH_METRICS('Fashion', '2025'),
-    demoUrl: 'https://phase-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Phase', 'seasonal fashion collections'),
-  },
-  {
-    id: 19, title: 'Renewed Mind', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Mental wellness & self-improvement brand with calming design and motivational product copy',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/RenewedMind.png', tags: LIQ,
-    metrics: SH_METRICS('Wellness', '2025'),
-    demoUrl: 'https://renewedmind.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Renewed Mind', 'mental wellness & self-improvement'),
-  },
-  {
-    id: 18, title: 'Rumizi', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'African-inspired lifestyle brand with vibrant cultural aesthetics and modern Shopify layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/rumizi.png', tags: LIQ,
-    metrics: SH_METRICS('Lifestyle', '2025'),
-    demoUrl: 'https://rumizi.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Rumizi', 'African-inspired lifestyle'),
-  },
-  {
-    id: 17, title: 'Sofi', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Elegant women\'s accessories brand with minimalist design and premium product showcase',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/sofi.jpeg', tags: LIQ,
-    metrics: SH_METRICS('Accessories', '2025'),
-    demoUrl: 'https://sofi-store.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Sofi', 'women\'s accessories'),
-  },
-  {
-    id: 16, title: 'Soniva', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Audio & sound equipment brand with tech-forward design and detailed product specs',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/soniva.png', tags: LIQ,
-    metrics: SH_METRICS('Electronics', '2025'),
-    demoUrl: 'https://soniva.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Soniva', 'audio & sound equipment'),
-  },
-  {
-    id: 15, title: 'Sparex', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Agricultural & tractor parts brand with industrial-grade catalog and dealer-focused layout',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/sparex.png', tags: LIQ,
-    metrics: SH_METRICS('Agriculture', '2025'),
-    demoUrl: 'https://sparex.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Sparex', 'agricultural parts & equipment'),
-  },
-  {
-    id: 14, title: 'Strong Supplement', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Sports nutrition & supplement brand with bold athletic design and trust-building sections',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/strong.png', tags: LIQ,
-    metrics: SH_METRICS('Supplements', '2025'),
-    demoUrl: 'https://strong-supplement.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Strong Supplement', 'sports nutrition & supplements'),
-  },
-  {
-    id: 13, title: 'Strutivo', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Contemporary fashion label with clean, structural design and editorial product storytelling',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/strutivo.png', tags: LIQ,
-    metrics: SH_METRICS('Fashion', '2025'),
-    demoUrl: 'https://strutivo.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Strutivo', 'contemporary fashion label'),
-  },
-  {
-    id: 12, title: 'Varotis', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Luxury home goods brand with premium product styling and curated collection pages',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/varotis.png', tags: LIQ,
-    metrics: SH_METRICS('Home Goods', '2025'),
-    demoUrl: 'https://varotis.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Varotis', 'luxury home goods'),
-  },
-  {
-    id: 11, title: 'Water Brand', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Premium water & hydration brand with clean, minimal design and health-focused messaging',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/water.png', tags: LIQ,
-    metrics: SH_METRICS('Beverage', '2025'),
-    demoUrl: 'https://water-brand.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Water Brand', 'premium hydration'),
-  },
-  {
-    id: 10, title: 'Winomma', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'Wine & fine dining brand with sophisticated dark aesthetics and curated wine collections',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/winomma.png', tags: LIQ,
-    metrics: SH_METRICS('Wine', '2025'),
-    demoUrl: 'https://winomma.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Winomma', 'fine wine & dining'),
-  },
-  {
-    id: 9, title: 'Wolle4You', date: '2025', team: 'Solo', featured: false,
-    subtitle: 'German yarn & knitting supplies brand with cozy aesthetics and craft-community focus',
-    category: 'shopify', displayCategory: 'E-commerce',
-    image: '/wolle4you.png', tags: LIQ,
-    metrics: SH_METRICS('Craft', '2025'),
-    demoUrl: 'https://wolle4you.myshopify.com/', githubUrl: '',
-    caseStudy: SH_CS('Wolle4You', 'yarn & knitting supplies'),
-  },
-  // ─── REACT / AI PROJECTS ───────────────────────────────────────────────────
-  {
-    id: 'hydrostore', title: 'HydroStore Headless Portal', featured: true,
-    subtitle: 'High-performance headless ecommerce client with Shopify Storefront API & GraphQL',
-    category: 'react', displayCategory: 'Headless Commerce',
-    image: 'linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%)',
-    tags: ['React', 'TypeScript', 'Shopify Storefront API', 'GraphQL', 'Tailwind CSS'],
-    metrics: [{ label: 'Page Load', value: '0.4s' }, { label: 'Conv. Lift', value: '+34%' }, { label: 'Lighthouse', value: '99/100' }],
-    demoUrl: '#', githubUrl: '#',
+    id: 53,
+    title: "iBlue Labs",
+    subtitle: "Shopify store for a premium wellness brand featuring bold visuals, trust-focused sections, and a high-converting supplement product layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/ibluelabs.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://www.ibluelabs.co.uk/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
     caseStudy: {
-      problem: 'Client had declining sales from slow legacy Liquid layouts with inflexible catalog systems.',
-      solution: 'Built a fully headless React client querying Shopify Storefront API with compiled GraphQL queries and edge caching.',
-      process: ['Audited catalog endpoints and compiled high-performance query batches.', 'Engineered responsive UI with Tailwind.', 'Wired cart state persistence using Zustand.'],
-      result: 'Accelerated page loading by 70%, lifting checkout conversion by 34%.',
-    },
+      problem: `Client needed a custom solution tailored for ${"iBlue Labs"} to improve user engagement and operations.`,
+      solution: "Shopify store for a premium wellness brand featuring bold visuals, trust-focused sections, and a high-converting supplement product layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"iBlue Labs"}, achieving higher conversion and better user experience.`
+    }
   },
   {
-    id: 'saas-dashboard', title: 'SaaS Dashboard Hub', featured: true,
-    subtitle: 'Next-gen real-time analytics dashboard for financial statistics and team operations',
-    category: 'react', displayCategory: 'React Web App',
-    image: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
-    tags: ['React', 'TypeScript', 'Recharts', 'Zustand', 'Supabase', 'Tailwind'],
-    metrics: [{ label: 'Sync Latency', value: '<50ms' }, { label: 'Users', value: '15k+' }, { label: 'Cost Cut', value: '-28%' }],
-    demoUrl: '#', githubUrl: '#',
+    id: 52,
+    title: "Ferri Fashion Store",
+    subtitle: "Shopify store for a luxury fashion brand featuring elegant design, refined aesthetics, and a clean, high-end shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/ferri.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://ferri-9103.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
     caseStudy: {
-      problem: 'Corporate managers struggled to align metrics across disjointed database sources.',
-      solution: 'Built a consolidated real-time dashboard with live charts, transaction flows, and optimized PostgreSQL indexing.',
-      process: ['Designed light/dark Figma mockups.', 'Wired real-time WebSocket sync pipelines.', 'Implemented memoized client-side calculations for heavy charts.'],
-      result: 'Reduced decision latency and saved 28% in infrastructure costs.',
-    },
+      problem: `Client needed a custom solution tailored for ${"Ferri Fashion Store"} to improve user engagement and operations.`,
+      solution: "Shopify store for a luxury fashion brand featuring elegant design, refined aesthetics, and a clean, high-end shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Ferri Fashion Store"}, achieving higher conversion and better user experience.`
+    }
   },
   {
-    id: 'resume-builder', title: 'AI ATS Resume Customizer', featured: true,
-    subtitle: 'Live CV editor with ATS score analysis, multiple templates, and one-click PDF export',
-    category: 'ai', displayCategory: 'AI Product',
-    image: 'linear-gradient(135deg, #a855f7 0%, #d946ef 100%)',
-    tags: ['React', 'TypeScript', 'Zustand', 'Tailwind CSS', 'Print Engine'],
-    metrics: [{ label: 'Resumes Built', value: '1.2k+' }, { label: 'ATS Boost', value: '+18 pts' }, { label: 'PDF Build', value: '<2s' }],
-    demoUrl: '#', githubUrl: '#',
+    id: 51,
+    title: "5 Star Magnets",
+    subtitle: "Shopify store for a custom sports magnet brand featuring personalized products, strong visual storytelling, and a conversion-focused layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/5star-magnets.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://5-star-magnets-2.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
     caseStudy: {
-      problem: 'Job seekers lacked tools to adapt resumes to ATS parsing, losing recruiter attention.',
-      solution: 'Built a full editing workstation with immediate ATS checks, smart bullet formatting, and crisp PDF export.',
-      process: ['Created modular resume schema for personal data, work history, and skills.', 'Built regex-based ATS keyword density parser.', 'Implemented optimized @media print styles for single-page PDFs.'],
-      result: 'Empowered job hunters to boost ATS scores and get more recruiter callbacks.',
-    },
-  },
-  // ─── FULLSTACK / HEALTHCARE ─────────────────────────────────────────────────
-  {
-    id: 'ihss', title: 'Integrated Healthcare Support', date: '2024', team: 'Solo', featured: true,
-    subtitle: 'Full-stack healthcare system — appointments, digital records, face-verified discounts & admin control',
-    category: 'fullstack', displayCategory: 'Healthcare',
-    image: '/ihss.png', tags: ['React', 'Next.js', 'Node.js', 'MySQL'],
-    password: 'IHSS2024',
-    metrics: [{ label: 'Stack', value: 'Next.js' }, { label: 'DB', value: 'MySQL' }, { label: 'Year', value: '2024' }],
-    demoUrl: '', githubUrl: 'https://github.com/rifat3790/Integrated-Healthcare-Support-System-IHSS-',
-    caseStudy: {
-      problem: 'Healthcare providers needed a secure digital system to manage patient appointments, records, and access control.',
-      solution: 'Built a full-stack healthcare platform with role-based auth, appointment scheduling, medical records, and face-verified discount validation.',
-      process: ['Designed secure role-based portals for admin and patients.', 'Implemented doctor appointment scheduling with calendar integration.', 'Built face verification for identity-confirmed discounts.', 'Created comprehensive admin panel for full system control.'],
-      result: 'Delivered a production-ready healthcare management platform securing patient data while streamlining administrative efficiency.',
-    },
+      problem: `Client needed a custom solution tailored for ${"5 Star Magnets"} to improve user engagement and operations.`,
+      solution: "Shopify store for a custom sports magnet brand featuring personalized products, strong visual storytelling, and a conversion-focused layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"5 Star Magnets"}, achieving higher conversion and better user experience.`
+    }
   },
   {
-    id: 'green-healthcare', title: 'Green Healthcare', date: '2024', team: 'Solo', featured: true,
-    subtitle: 'React & Firebase health fair platform with workshops, fitness programs, screenings & auth',
-    category: 'react', displayCategory: 'Healthcare',
-    image: '/green.png', tags: ['React', 'Firebase'],
-    password: 'GH2024',
-    metrics: [{ label: 'Backend', value: 'Firebase' }, { label: 'Auth', value: 'Enabled' }, { label: 'Year', value: '2024' }],
-    demoUrl: 'https://health-fairs-664ee.web.app/', githubUrl: '',
+    id: 50,
+    title: "RoaVO Shop",
+    subtitle: "Shopify store for a voice-over apparel brand featuring lifestyle-driven design, niche-focused branding, and a conversion-optimized product layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/roavoshop.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://www.roavoshop.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
     caseStudy: {
-      problem: 'A health initiative needed an accessible digital platform for community wellness engagement.',
-      solution: 'Built a responsive React + Firebase app with authentication, workshop registration, fitness listings, and health resource library.',
-      process: ['Implemented Firebase auth with secure session management.', 'Created workshop and fitness program discovery screens.', 'Built health screening booking flows and resource library.', 'Designed mobile-first responsive layouts.'],
-      result: 'Launched a functional health fair platform connecting users with wellness resources and community health programs.',
-    },
+      problem: `Client needed a custom solution tailored for ${"RoaVO Shop"} to improve user engagement and operations.`,
+      solution: "Shopify store for a voice-over apparel brand featuring lifestyle-driven design, niche-focused branding, and a conversion-optimized product layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"RoaVO Shop"}, achieving higher conversion and better user experience.`
+    }
   },
+  {
+    id: 49,
+    title: "Lorenzé Beauty Box",
+    subtitle: "Shopify store for a premium beauty brand, featuring bundle offers, product-focused layout, and a luxury conversion-driven design.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/lorenze.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://shop.hairlohne.de/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Lorenzé Beauty Box"} to improve user engagement and operations.`,
+      solution: "Shopify store for a premium beauty brand, featuring bundle offers, product-focused layout, and a luxury conversion-driven design.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Lorenzé Beauty Box"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 48,
+    title: "Expedition Rally",
+    subtitle: "Shopify store for a motorcycle adventure brand, featuring tour packages, bold visuals, and a conversion-focused booking layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/expedition-rally.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://expeditionrally.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Expedition Rally"} to improve user engagement and operations.`,
+      solution: "Shopify store for a motorcycle adventure brand, featuring tour packages, bold visuals, and a conversion-focused booking layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Expedition Rally"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 47,
+    title: "Winomma",
+    subtitle: "Shopify store for a macadamia-based food brand, featuring bold visuals, storytelling sections, and a product-focused layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/winomma.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://winomma.io/",
+    githubUrl: "",
+    password: "4000000000",
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Winomma"} to improve user engagement and operations.`,
+      solution: "Shopify store for a macadamia-based food brand, featuring bold visuals, storytelling sections, and a product-focused layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Winomma"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 46,
+    title: "ARMRA Skincare",
+    subtitle: "Shopify store for a skincare brand, featuring product-focused landing pages, ingredient highlights, and a clean conversion-driven layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/armra.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://armra-colostrum.myshopify.com/",
+    githubUrl: "",
+    password: "1",
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"ARMRA Skincare"} to improve user engagement and operations.`,
+      solution: "Shopify store for a skincare brand, featuring product-focused landing pages, ingredient highlights, and a clean conversion-driven layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"ARMRA Skincare"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 45,
+    title: "Blank Club",
+    subtitle: "Shopify store for a minimal apparel brand, featuring clean design, bundle products, and a simple conversion-focused layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/blank-club.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://blank-club.myshopify.com/",
+    githubUrl: "",
+    password: "1",
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Blank Club"} to improve user engagement and operations.`,
+      solution: "Shopify store for a minimal apparel brand, featuring clean design, bundle products, and a simple conversion-focused layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Blank Club"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 44,
+    title: "BloomShine Florist",
+    subtitle: "Shopify store for a flower and gift brand, featuring collection-based shopping, occasion-based categories, and a clean conversion-focused layout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/bloomshine.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://bloomshine.sg/",
+    githubUrl: "",
+    password: "rtaygh",
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"BloomShine Florist"} to improve user engagement and operations.`,
+      solution: "Shopify store for a flower and gift brand, featuring collection-based shopping, occasion-based categories, and a clean conversion-focused layout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"BloomShine Florist"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 43,
+    title: "Dizzy Doodle Apparel",
+    subtitle: "Shopify store for Dizzy Doodle Apparel, a fun and lifestyle-driven apparel brand designed for dog lovers. The website features a vibrant and engaging homepage with lifestyle hero sections, playful product illustrations, and strong emotional storytelling centered around pet companionship. It includes collection-based shopping (seasonal designs, dog sports, outdoor themes), featured and new arrival product grids, promotional offer banners, customer testimonials, and newsletter integration. The overall experience is optimized for conversion with a visually appealing layout, clear product categorization, and a brand-focused shopping journey.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/dizzy-doodle.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://dizzydoodleapparel.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Dizzy Doodle Apparel"} to improve user engagement and operations.`,
+      solution: "Shopify store for Dizzy Doodle Apparel, a fun and lifestyle-driven apparel brand designed for dog lovers. The website features a vibrant and engaging homepage with lifestyle hero sections, playful product illustrations, and strong emotional storytelling centered around pet companionship. It includes collection-based shopping (seasonal designs, dog sports, outdoor themes), featured and new arrival product grids, promotional offer banners, customer testimonials, and newsletter integration. The overall experience is optimized for conversion with a visually appealing layout, clear product categorization, and a brand-focused shopping journey.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Dizzy Doodle Apparel"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 42,
+    title: "RenewedMind Co.",
+    subtitle: "Shopify store for RenewedMind Co., a premium wellness and supplement brand focused on mental clarity, stress relief, and overall body balance. The website features a high-converting lifestyle-driven homepage with strong hero messaging, science-backed ingredient highlights, trust-building certifications, and product-benefit focused storytelling. It includes collection-based product browsing, supplement education sections, customer testimonials, FAQ blocks, and conversion-optimized product presentation designed to enhance user trust and drive sales.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/RenewedMind.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://feguqf-gf.myshopify.com/",
+    githubUrl: "",
+    password: "imeubi",
+    featured: true,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"RenewedMind Co."} to improve user engagement and operations.`,
+      solution: "Shopify store for RenewedMind Co., a premium wellness and supplement brand focused on mental clarity, stress relief, and overall body balance. The website features a high-converting lifestyle-driven homepage with strong hero messaging, science-backed ingredient highlights, trust-building certifications, and product-benefit focused storytelling. It includes collection-based product browsing, supplement education sections, customer testimonials, FAQ blocks, and conversion-optimized product presentation designed to enhance user trust and drive sales.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"RenewedMind Co."}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 41,
+    title: "FODN Commercial Furniture",
+    subtitle: "Shopify store for FODN, specializing in commercial and hospitality furniture including seating, tables, lounge furniture, and workspace solutions. The website focuses on category-driven product discovery, project portfolio showcases, brand partnership displays, commercial-grade product presentation, and B2B-focused conversion experience for hospitality, education, and accommodation sectors.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/fodn-furniture.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://siediti.com.au/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"FODN Commercial Furniture"} to improve user engagement and operations.`,
+      solution: "Shopify store for FODN, specializing in commercial and hospitality furniture including seating, tables, lounge furniture, and workspace solutions. The website focuses on category-driven product discovery, project portfolio showcases, brand partnership displays, commercial-grade product presentation, and B2B-focused conversion experience for hospitality, education, and accommodation sectors.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"FODN Commercial Furniture"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 40,
+    title: "Essence of Peace",
+    subtitle: "Shopify store for Essence of Peace, specializing in premium home fragrance diffusers and essential oil blends designed to create a calm and relaxing home environment. The website focuses on luxury lifestyle storytelling, fragrance collection education, product-benefit focused content blocks, trust-building customer reviews, and conversion-optimized single and collection-based shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/essence-of-peace.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://essenceofpeace.co.uk",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Essence of Peace"} to improve user engagement and operations.`,
+      solution: "Shopify store for Essence of Peace, specializing in premium home fragrance diffusers and essential oil blends designed to create a calm and relaxing home environment. The website focuses on luxury lifestyle storytelling, fragrance collection education, product-benefit focused content blocks, trust-building customer reviews, and conversion-optimized single and collection-based shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Essence of Peace"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 39,
+    title: "Wolle4You",
+    subtitle: "Shopify store for Wolle4You, specializing in premium yarns, knitting materials, and wool-based crafting supplies. The website focuses on lifestyle-driven product storytelling, seasonal collection merchandising, category-based yarn discovery, crafting inspiration content, blog-driven community engagement, and conversion-focused product grid shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/wolle4you.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://wolle4you.de",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Wolle4You"} to improve user engagement and operations.`,
+      solution: "Shopify store for Wolle4You, specializing in premium yarns, knitting materials, and wool-based crafting supplies. The website focuses on lifestyle-driven product storytelling, seasonal collection merchandising, category-based yarn discovery, crafting inspiration content, blog-driven community engagement, and conversion-focused product grid shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Wolle4You"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 38,
+    title: "BIG D Energy",
+    subtitle: "Shopify store for BIG D Energy, specializing in premium testosterone support supplements designed to enhance strength, stamina, and overall performance. The website focuses on single-product conversion strategy, scientific ingredient education, results-driven testimonial storytelling, trust-building certification highlights, and high-converting supplement-focused landing page experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/big-d-energy.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://bg-d-energy.myshopify.com/",
+    githubUrl: "",
+    password: "1",
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"BIG D Energy"} to improve user engagement and operations.`,
+      solution: "Shopify store for BIG D Energy, specializing in premium testosterone support supplements designed to enhance strength, stamina, and overall performance. The website focuses on single-product conversion strategy, scientific ingredient education, results-driven testimonial storytelling, trust-building certification highlights, and high-converting supplement-focused landing page experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"BIG D Energy"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 37,
+    title: "Soniva Ultrasonic Cleaner",
+    subtitle: "Shopify store for Soniva, specializing in ultrasonic cleaning machines for jewelry, glasses, watches, and daily accessories. The website focuses on single-product conversion optimization, problem-solution based storytelling, feature-driven trust sections, educational how-it-works blocks, customer review validation, and streamlined add-to-cart buying experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/soniva.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://dosetrack.myshopify.com",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Soniva Ultrasonic Cleaner"} to improve user engagement and operations.`,
+      solution: "Shopify store for Soniva, specializing in ultrasonic cleaning machines for jewelry, glasses, watches, and daily accessories. The website focuses on single-product conversion optimization, problem-solution based storytelling, feature-driven trust sections, educational how-it-works blocks, customer review validation, and streamlined add-to-cart buying experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Soniva Ultrasonic Cleaner"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 36,
+    title: "OGH Auto Parts",
+    subtitle: "Shopify store for OGH Auto Parts, specializing in OEM and performance auto parts for various vehicle brands. The website features vehicle-based part finder functionality, brand-focused trust sections, hot deals and inventory-driven product grids, automotive brand partnerships display, and conversion-focused shopping experience tailored for auto parts customers.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/ogh-auto-parts.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://jv0c9tqt4dmzrvmu-96131580199.shopifypreview.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"OGH Auto Parts"} to improve user engagement and operations.`,
+      solution: "Shopify store for OGH Auto Parts, specializing in OEM and performance auto parts for various vehicle brands. The website features vehicle-based part finder functionality, brand-focused trust sections, hot deals and inventory-driven product grids, automotive brand partnerships display, and conversion-focused shopping experience tailored for auto parts customers.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"OGH Auto Parts"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 35,
+    title: "AMONE Fragrance",
+    subtitle: "Shopify store for AMONE Fragrance, specializing in modern luxury-inspired fragrance collections for men, women, and unisex audiences. The website focuses on premium brand storytelling, bundle and upsell-driven sales strategy, minimalist luxury product presentation, FAQ-driven customer education, and conversion-focused fragrance collection browsing experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/amone.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://r2vhgb-1e.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"AMONE Fragrance"} to improve user engagement and operations.`,
+      solution: "Shopify store for AMONE Fragrance, specializing in modern luxury-inspired fragrance collections for men, women, and unisex audiences. The website focuses on premium brand storytelling, bundle and upsell-driven sales strategy, minimalist luxury product presentation, FAQ-driven customer education, and conversion-focused fragrance collection browsing experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"AMONE Fragrance"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 34,
+    title: "Varotis POS Solutions",
+    subtitle: "Shopify store for Varotis, specializing in POS systems, payment terminals, and business operation tools. The website focuses on modern B2B product presentation, POS solution bundles, secure payment technology showcasing, and conversion-focused product and solution-driven landing experiences for retail and business owners.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/varotis.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://varotis.com",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Varotis POS Solutions"} to improve user engagement and operations.`,
+      solution: "Shopify store for Varotis, specializing in POS systems, payment terminals, and business operation tools. The website focuses on modern B2B product presentation, POS solution bundles, secure payment technology showcasing, and conversion-focused product and solution-driven landing experiences for retail and business owners.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Varotis POS Solutions"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 33,
+    title: "Anush Scales",
+    subtitle: "High-converting business website for Anush Scales, focused on Google Ads management and lead generation services for local businesses. The website features conversion-driven landing page structure, trust-building social proof sections, service breakdown blocks, client testimonials, founder branding, and strong call-to-action focused UX to maximize booked calls and lead conversions.",
+    category: 'shopify',
+    displayCategory: "Business / Lead Generation",
+    image: "/anush-scales.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "Business / Lead Generation" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://anushscales.com",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Anush Scales"} to improve user engagement and operations.`,
+      solution: "High-converting business website for Anush Scales, focused on Google Ads management and lead generation services for local businesses. The website features conversion-driven landing page structure, trust-building social proof sections, service breakdown blocks, client testimonials, founder branding, and strong call-to-action focused UX to maximize booked calls and lead conversions.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Anush Scales"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 32,
+    title: "Caring Gate",
+    subtitle: "Shopify store for Caring Gate, specializing in mobility aids, elderly support products, and daily living assistance tools. The website focuses on trust-driven product presentation, accessibility-focused shopping experience, health-support product collections, and conversion-optimized product discovery for senior care and independence support.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/caring-gate.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://caring-gate-2.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Caring Gate"} to improve user engagement and operations.`,
+      solution: "Shopify store for Caring Gate, specializing in mobility aids, elderly support products, and daily living assistance tools. The website focuses on trust-driven product presentation, accessibility-focused shopping experience, health-support product collections, and conversion-optimized product discovery for senior care and independence support.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Caring Gate"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 31,
+    title: "LYQORA Fragrance",
+    subtitle: "Shopify store for LYQORA Fragrance, featuring premium lifestyle-focused product storytelling for luxury home fragrance products. The website highlights minimalist luxury design, single-product brand focus, emotional brand storytelling, high-end product presentation, and conversion-optimized product detail experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/lyqora.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://lyqorahome.de",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"LYQORA Fragrance"} to improve user engagement and operations.`,
+      solution: "Shopify store for LYQORA Fragrance, featuring premium lifestyle-focused product storytelling for luxury home fragrance products. The website highlights minimalist luxury design, single-product brand focus, emotional brand storytelling, high-end product presentation, and conversion-optimized product detail experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"LYQORA Fragrance"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 30,
+    title: "Little Blue Pigeon Bookstore",
+    subtitle: "Shopify store for Little Blue Pigeon Bookstore, featuring curated book collections, event-driven community engagement, and a modern bookstore shopping experience. The website includes collection-based browsing, featured book showcases, upcoming event management, newsletter-driven customer retention, and a clean editorial-style layout for book discovery.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/little-blue-pigeon.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://littlebluepigeonbooks.com",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Little Blue Pigeon Bookstore"} to improve user engagement and operations.`,
+      solution: "Shopify store for Little Blue Pigeon Bookstore, featuring curated book collections, event-driven community engagement, and a modern bookstore shopping experience. The website includes collection-based browsing, featured book showcases, upcoming event management, newsletter-driven customer retention, and a clean editorial-style layout for book discovery.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Little Blue Pigeon Bookstore"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 29,
+    title: "Strutivo",
+    subtitle: "Shopify store for Strutivo, specializing in professional masking solutions, painting tools, and industrial surface protection products. The website focuses on B2B-style product presentation, category-driven navigation, bulk-ready product listings, industrial branding, and conversion-focused product grids for trade professionals and businesses.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/strutivo.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://strutivo.de",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Strutivo"} to improve user engagement and operations.`,
+      solution: "Shopify store for Strutivo, specializing in professional masking solutions, painting tools, and industrial surface protection products. The website focuses on B2B-style product presentation, category-driven navigation, bulk-ready product listings, industrial branding, and conversion-focused product grids for trade professionals and businesses.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Strutivo"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 28,
+    title: "Health Fire Ice",
+    subtitle: "Shopify store for Health Fire Ice, specializing in premium home wellness and recovery equipment including cold plunge tubs, indoor saunas, and outdoor sauna solutions. The website features luxury lifestyle visuals, science-backed wellness benefit sections, premium product showcases, brand trust building, and conversion-focused collection and product presentation.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/health-fire-ice.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://healthfireice.com",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Health Fire Ice"} to improve user engagement and operations.`,
+      solution: "Shopify store for Health Fire Ice, specializing in premium home wellness and recovery equipment including cold plunge tubs, indoor saunas, and outdoor sauna solutions. The website features luxury lifestyle visuals, science-backed wellness benefit sections, premium product showcases, brand trust building, and conversion-focused collection and product presentation.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Health Fire Ice"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 27,
+    title: "Masonic Jewellery",
+    subtitle: "Shopify store for Masonic Jewellery, featuring premium Masonic rings, pendants, pins, cufflinks, and accessories. The website focuses on luxury product presentation, collection-based navigation, trust-building service sections, custom jewellery services, and heritage-focused brand storytelling to enhance customer confidence and conversions.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/masonic.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://masonic-jewellery.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Masonic Jewellery"} to improve user engagement and operations.`,
+      solution: "Shopify store for Masonic Jewellery, featuring premium Masonic rings, pendants, pins, cufflinks, and accessories. The website focuses on luxury product presentation, collection-based navigation, trust-building service sections, custom jewellery services, and heritage-focused brand storytelling to enhance customer confidence and conversions.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Masonic Jewellery"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 26,
+    title: "Furroow",
+    subtitle: "Shopify store for Furroow, specializing in personalized dog tags and pet accessories. The website features lifestyle-focused hero sections, product customization-focused shopping flow, conversion-optimized product collections, trust-driven feature highlights, customer testimonials, and a strong pet community brand experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/furroow.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2026" },
+    ],
+    demoUrl: "https://furroow.nl",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2026",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Furroow"} to improve user engagement and operations.`,
+      solution: "Shopify store for Furroow, specializing in personalized dog tags and pet accessories. The website features lifestyle-focused hero sections, product customization-focused shopping flow, conversion-optimized product collections, trust-driven feature highlights, customer testimonials, and a strong pet community brand experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Furroow"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 24,
+    title: "Burlap & Oak",
+    subtitle: "Shopify store for Burlap & Oak, showcasing handcrafted furniture with a refined rustic aesthetic, curated collections, and a premium shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/bur.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://burlapandoak.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Burlap & Oak"} to improve user engagement and operations.`,
+      solution: "Shopify store for Burlap & Oak, showcasing handcrafted furniture with a refined rustic aesthetic, curated collections, and a premium shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Burlap & Oak"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 23,
+    title: "Cross Woven",
+    subtitle: "Shopify store for Cross Woven, featuring faith-inspired apparel, clean modern layouts, curated collections, and a smooth shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/cross.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://crosswoven.shop/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Cross Woven"} to improve user engagement and operations.`,
+      solution: "Shopify store for Cross Woven, featuring faith-inspired apparel, clean modern layouts, curated collections, and a smooth shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Cross Woven"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 22,
+    title: "Pop Chic Activewear",
+    subtitle: "Shopify store for Pop Chic Activewear, featuring a clean lifestyle-focused design, category-based shopping, trending products, and a smooth customer experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/Make.jfif",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://zpe8gw-10.myshopify.com/",
+    githubUrl: "",
+    password: "taodee",
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Pop Chic Activewear"} to improve user engagement and operations.`,
+      solution: "Shopify store for Pop Chic Activewear, featuring a clean lifestyle-focused design, category-based shopping, trending products, and a smooth customer experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Pop Chic Activewear"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 21,
+    title: "Muffits",
+    subtitle: "Shopify store for Muffits, featuring bold branding, vibrant visuals, custom product sections, and an engaging customer-focused shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/muffits.jfif",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://en84v8v903z8v10n-51445301420.shopifypreview.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Muffits"} to improve user engagement and operations.`,
+      solution: "Shopify store for Muffits, featuring bold branding, vibrant visuals, custom product sections, and an engaging customer-focused shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Muffits"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 20,
+    title: "Panama Blue",
+    subtitle: "Shopify store for Panama Blue, featuring immersive visual storytelling, premium product presentation, and a nature-inspired brand experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/panama.jfif",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://twvzvf-i0.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Panama Blue"} to improve user engagement and operations.`,
+      solution: "Shopify store for Panama Blue, featuring immersive visual storytelling, premium product presentation, and a nature-inspired brand experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Panama Blue"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 19,
+    title: "Koffee Lane",
+    subtitle: "Shopify store for Koffee Lane, featuring vibrant product galleries, mobile optimization, and user-friendly navigation.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/coffee.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://coffeelane0.myshopify.com/",
+    githubUrl: "#",
+    password: "rifat",
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Koffee Lane"} to improve user engagement and operations.`,
+      solution: "Shopify store for Koffee Lane, featuring vibrant product galleries, mobile optimization, and user-friendly navigation.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Koffee Lane"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 18,
+    title: "Sofi Swim",
+    subtitle: "Shopify store for Sofi Swim, featuring vibrant product galleries, mobile optimization, and user-friendly navigation.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/sofi.jpeg",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://sofi-swim-2.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Sofi Swim"} to improve user engagement and operations.`,
+      solution: "Shopify store for Sofi Swim, featuring vibrant product galleries, mobile optimization, and user-friendly navigation.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Sofi Swim"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 17,
+    title: "Vue 362",
+    subtitle: "Developed Vue 362 Shopify store with custom theme enhancements and responsive layouts for a seamless shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/eye.jpeg",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://vue-362.myshopify.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Vue 362"} to improve user engagement and operations.`,
+      solution: "Developed Vue 362 Shopify store with custom theme enhancements and responsive layouts for a seamless shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Vue 362"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 16,
+    title: "Shop Giselle",
+    subtitle: "Shopify store for Shop Giselle, focusing on elegant design, easy product discovery, and secure checkout.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/giselle.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://shopgiselle.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Shop Giselle"} to improve user engagement and operations.`,
+      solution: "Shopify store for Shop Giselle, focusing on elegant design, easy product discovery, and secure checkout.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Shop Giselle"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 15,
+    title: "Strong Roots Brand",
+    subtitle: "Custom Shopify solution for Strong Roots Brand, with branded visuals, product filtering, and smooth shopping experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/strong.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://strongrootsbrand.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Strong Roots Brand"} to improve user engagement and operations.`,
+      solution: "Custom Shopify solution for Strong Roots Brand, with branded visuals, product filtering, and smooth shopping experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Strong Roots Brand"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 14,
+    title: "Water Quality USA",
+    subtitle: "Shopify store for Water Quality USA, providing a clean interface for water testing products and efficient order management.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/water.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://waterqualityusa.myshopify.com/",
+    githubUrl: "",
+    password: "water123",
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Water Quality USA"} to improve user engagement and operations.`,
+      solution: "Shopify store for Water Quality USA, providing a clean interface for water testing products and efficient order management.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Water Quality USA"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 13,
+    title: "Burlap & Oak",
+    subtitle: "Developed Burlap & Oak's Shopify store with a focus on rustic design, easy navigation, and optimized for conversions.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/burlap.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://burlapandoak.com/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Burlap & Oak"} to improve user engagement and operations.`,
+      solution: "Developed Burlap & Oak's Shopify store with a focus on rustic design, easy navigation, and optimized for conversions.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Burlap & Oak"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 12,
+    title: "Kitfix",
+    subtitle: "Shopify e-commerce solution for Kitfix, featuring dynamic product listings, mobile-friendly design, and integrated payment gateways.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/kitfix.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://kitfix.com/",
+    githubUrl: "",
+    
+    featured: true,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Kitfix"} to improve user engagement and operations.`,
+      solution: "Shopify e-commerce solution for Kitfix, featuring dynamic product listings, mobile-friendly design, and integrated payment gateways.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Kitfix"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 11,
+    title: "Ascend Physique of a God",
+    subtitle: "Custom Shopify store for Ascend Physique of a God, with tailored product pages, branding, and streamlined checkout process.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/ascend.jpg",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://ascendphysiqueofagod.store/",
+    githubUrl: "",
+    
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Ascend Physique of a God"} to improve user engagement and operations.`,
+      solution: "Custom Shopify store for Ascend Physique of a God, with tailored product pages, branding, and streamlined checkout process.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Ascend Physique of a God"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 10,
+    title: "Rumizii",
+    subtitle: "Developed a Shopify store for Rumizii UK, implementing custom layouts, responsive design, and enhanced user experience for fashion products.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/rumizi.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://rumizii.co.uk/",
+    githubUrl: "",
+    password: "thewtu",
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Rumizii"} to improve user engagement and operations.`,
+      solution: "Developed a Shopify store for Rumizii UK, implementing custom layouts, responsive design, and enhanced user experience for fashion products.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Rumizii"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 9,
+    title: "Sperax",
+    subtitle: "Shopify-based e-commerce platform for Sperax, focusing on brand-centric design, product catalog, and secure payment integration.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/sparex.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://sperax.com/",
+    githubUrl: "",
+    password: "SPX2025",
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Sperax"} to improve user engagement and operations.`,
+      solution: "Shopify-based e-commerce platform for Sperax, focusing on brand-centric design, product catalog, and secure payment integration.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Sperax"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 8,
+    title: "ITS Phase",
+    subtitle: "A modern Shopify store for ITS Phase, featuring custom theme development, optimized product pages, and seamless checkout experience.",
+    category: 'shopify',
+    displayCategory: "E-commerce",
+    image: "/phase.png",
+    tags: ["Shopify","Liquid","JavaScript","HTML","CSS"],
+    metrics: [
+      { label: 'Type', value: "E-commerce" },
+      { label: 'Year', value: "2025" },
+    ],
+    demoUrl: "https://itsphase.com/",
+    githubUrl: "",
+    password: "ITS2025",
+    featured: false,
+    date: "2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"ITS Phase"} to improve user engagement and operations.`,
+      solution: "A modern Shopify store for ITS Phase, featuring custom theme development, optimized product pages, and seamless checkout experience.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"ITS Phase"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 4,
+    title: "Portfolio Website",
+    subtitle: "A modern, responsive portfolio website with animations and dark mode support.",
+    category: 'react',
+    displayCategory: "Portfolio",
+    image: "/portfolio.png",
+    tags: ["React","Tailwind CSS","DaisyUI"],
+    metrics: [
+      { label: 'Type', value: "Portfolio" },
+      { label: 'Year', value: "13/08/2025" },
+    ],
+    demoUrl: "https://portfolio-tyko.vercel.app/",
+    githubUrl: "https://github.com/rifat3790/portfolio",
+    password: "PORT2025",
+    featured: true,
+    date: "13/08/2025",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Portfolio Website"} to improve user engagement and operations.`,
+      solution: "A modern, responsive portfolio website with animations and dark mode support.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Portfolio Website"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 2,
+    title: "Integrated Healthcare Support System",
+    subtitle: "The system securely manages user access, doctor appointments, digital medical records, face-verified discounts, and provides admins full control for efficient healthcare management.",
+    category: 'fullstack',
+    displayCategory: "Healthcare",
+    image: "/ihss.png",
+    tags: ["React","Next.js","Node.js","MySQL"],
+    metrics: [
+      { label: 'Type', value: "Healthcare" },
+      { label: 'Year', value: "12/02/2024" },
+    ],
+    demoUrl: "#",
+    githubUrl: "https://github.com/rifat3790/Integrated-Healthcare-Support-System-IHSS-",
+    password: "IHSS2024",
+    featured: true,
+    date: "12/02/2024",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Integrated Healthcare Support System"} to improve user engagement and operations.`,
+      solution: "The system securely manages user access, doctor appointments, digital medical records, face-verified discounts, and provides admins full control for efficient healthcare management.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Integrated Healthcare Support System"}, achieving higher conversion and better user experience.`
+    }
+  },
+  {
+    id: 1,
+    title: "Green Healthcare",
+    subtitle: "Developed with React and Firebase, featuring user auth, responsive layout, and sections on workshops, fitness, screenings, and health resources.",
+    category: 'react',
+    displayCategory: "Healthcare",
+    image: "/green.png",
+    tags: ["React","Firebase"],
+    metrics: [
+      { label: 'Type', value: "Healthcare" },
+      { label: 'Year', value: "15/12/2024" },
+    ],
+    demoUrl: "https://health-fairs-664ee.web.app/",
+    githubUrl: "",
+    password: "GH2024",
+    featured: true,
+    date: "15/12/2024",
+    team: "Solo",
+    caseStudy: {
+      problem: `Client needed a custom solution tailored for ${"Green Healthcare"} to improve user engagement and operations.`,
+      solution: "Developed with React and Firebase, featuring user auth, responsive layout, and sections on workshops, fitness, screenings, and health resources.",
+      process: ['Analyzed requirements and planned architecture.', 'Developed core features and integrated APIs.', 'Optimized performance and deployed the final application.'],
+      result: `Successfully launched ${"Green Healthcare"}, achieving higher conversion and better user experience.`
+    }
+  }
 ];
+
 
 export const TIMELINE: TimelineItem[] = [
   {
-    id: 't-1', year: '2024 - Present', type: 'work',
-    title: 'Lead React & Shopify Developer', subtitle: 'Freelance / Remote',
-    description: 'Building premium Shopify storefronts and React web applications for international clients. Delivered 40+ production Shopify stores and multiple full-stack applications.',
-    tags: ['React', 'Shopify Liquid', 'TypeScript', 'Next.js', 'Firebase'],
+    id: 't-1', year: 'Nov 2025 - Present', type: 'work',
+    title: 'Web Developer and Team Leader', subtitle: 'Softvence Agency',
+    description: 'Leading the web development team to build and deliver scalable web applications. Guiding the architecture, mentoring junior developers, and ensuring high-quality code delivery.',
+    tags: ['React', 'Next.js', 'Team Leadership', 'Full Stack Development'],
   },
   {
-    id: 't-2', year: '2022 - 2024', type: 'work',
-    title: 'Shopify Storefront Specialist', subtitle: 'Shopify Craft Studios',
-    description: 'Developed headless storefront networks using Hydrogen. Converted legacy Liquid themes and boosted Lighthouse performance scores across 15+ client projects.',
-    tags: ['Liquid', 'GraphQL', 'Shopify Storefront API'],
+    id: 't-2', year: 'Jun 2025 - Oct 2025', type: 'work',
+    title: 'Web Developer', subtitle: 'Sardar IT',
+    description: 'Developed and maintained responsive web applications, working closely with designers and product managers to translate requirements into technical solutions.',
+    tags: ['Frontend', 'Backend', 'Web Development'],
   },
   {
     id: 't-3', year: '2024', type: 'achievement',
-    title: 'IHSS Healthcare System — Solo Build', subtitle: 'University Engineering Council',
+    title: 'IHSS Healthcare System — Solo Build', subtitle: 'Green University of Bangladesh',
     description: 'Designed and delivered a full-stack Integrated Healthcare Support System as a solo project, receiving recognition for technical excellence and real-world applicability.',
   },
   {
-    id: 't-4', year: '2018 - 2022', type: 'education',
-    title: 'B.Sc. in Computer Science & Engineering', subtitle: 'University of Engineering and Technology',
+    id: 't-4', year: '2022 - 2026', type: 'education',
+    title: 'B.Sc. in Computer Science & Engineering', subtitle: 'Green University of Bangladesh',
     description: 'Specialized in Software Engineering, DBMS, and interactive client systems.',
     tags: ['Data Structures', 'OOP', 'SQL', 'Algorithms'],
   },

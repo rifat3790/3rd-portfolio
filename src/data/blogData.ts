@@ -88,7 +88,7 @@ Migrating to headless structures delivers immediate, verifiable enhancements:
     category: 'Shopify',
     tags: ['Shopify', 'Headless', 'GraphQL', 'React'],
     author: {
-      name: 'Refayet Hossen',
+      name: 'Md. Refayet Hossen',
       avatar: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
     },
     image: 'linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%)',
@@ -157,7 +157,7 @@ export const useStore = create(
     category: 'React',
     tags: ['React', 'Zustand', 'State Management'],
     author: {
-      name: 'Refayet Hossen',
+      name: 'Md. Refayet Hossen',
       avatar: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
     },
     image: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
@@ -208,7 +208,7 @@ Adding these spring coefficients removes the stiff browser transition feel, crea
     category: 'CSS',
     tags: ['Framer Motion', 'UX', 'CSS', 'Design'],
     author: {
-      name: 'Refayet Hossen',
+      name: 'Md. Refayet Hossen',
       avatar: 'linear-gradient(135deg, #10b981 0%, #059669 100%)',
     },
     image: 'linear-gradient(135deg, #a855f7 0%, #d946ef 100%)',
